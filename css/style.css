@@ -26,8 +26,8 @@ html{
 --font-semi-bold: 600;
 
 /* Color Variables */
---primary-color: #C87E4F;
---primary-color-hover: #6005f2;
+--primary-color: hsl(0, 20%, 99%);
+--primary-color-hover: #abf205;
 --text-color: #333;
 --text-color-light: #888682;
 --border-color: #484848;
