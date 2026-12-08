@@ -26,13 +26,13 @@ html{
 --font-semi-bold: 600;
 
 /* Color Variables */
---primary-color: hsl(0, 20%, 99%);
---primary-color-hover: #abf205;
+--primary-color: hsl(256, 92%, 50%);
+--primary-color-hover: #a5a0a0;
 --text-color: #333;
 --text-color-light: #888682;
 --border-color: #484848;
---white-color: #4a3f3f;
---section-bg: #797e83;
+--white-color: #FFFFFF;
+--section-bg: #FFFFFF;
 
 /* z-index */
 --z-overlay: 10;
